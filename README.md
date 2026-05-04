@@ -65,5 +65,5 @@ streamlit run app.py
 4. Set working directory to `BTC` if prompted.
 
 ## Links
-- Dashboard: (add deployed URL)
+- Dashboard: [URL](https://btc-predection.streamlit.app/)
 - Repository: (add GitHub URL)
